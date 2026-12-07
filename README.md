@@ -97,6 +97,7 @@
 - **[Startups FYI](https://www.startups.fyi)** · DA 19 · dofollow · free
 - **[FeedMyStartup](https://feedmystartup.com)** · DR 18 · dofollow · free
 - **[PromoteProject](https://promoteproject.com)** · DR 15 · dofollow · free
+- **[UsefulShelf](https://usefulshelf.co)** · conditional dofollow · free + paid tier — Dofollow link on app review pages for badge-verified free listings or $9 one-time Featured.
 
 ## How to Submit Efficiently
 
