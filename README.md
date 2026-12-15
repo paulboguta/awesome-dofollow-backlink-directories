@@ -35,7 +35,7 @@
 - **[AllTopStartups](https://alltopstartups.com)** · DA 72 · dofollow · free
 - **[BetaList](https://betalist.com)** · DR 67 · dofollow · free + paid tier — Pre-launch or recently-launched only.
 - **[AppSumo](https://appsumo.com)** · DR 61 · dofollow · free — Marketplace — partner approval required.
-- **[AIHuntList](https://aihuntlist.com)** · DR 61 · dofollow · free + paid tier — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
+- **[AIHuntList](https://aihuntlist.com)** · DR · dofollow · free + paid tier — AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
 - **[GoodFirms](https://www.goodfirms.co)** · DA 55 · dofollow · free + paid tier
 
 ## Tier 2 — Strong Authority (DR 30–59)
@@ -69,7 +69,7 @@
 - **[SaasGenius](https://www.saasgenius.com)** · DA 41 · dofollow · free
 - **[SoftwareWorld](https://www.softwareworld.co)** · DR 40 · dofollow · free
 - **[Landing Folio](https://www.landingfolio.com)** · DA 40 · dofollow · free
-- **[AITrustList](https://aitrustlist.com)** · DR 39 · dofollow · free + paid tier — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
+- **[AITrustList](https://aitrustlist.com)** · DR · dofollow · free + paid tier — AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
 - **[No Code Tools Directory](https://www.nocode.tech)** · DA 38 · dofollow · free
 - **[Supertools](https://supertools.therundown.ai)** · DA 38 · dofollow · free — Part of The Rundown AI.
 - **[The Startup Pitch](https://thestartuppitch.com)** · DA 36 · dofollow · free
