@@ -42,6 +42,7 @@
 *Strong second tier. Worth submitting to after Tier 1 is done.*
 
 - **[Toolify](https://www.toolify.ai)** · DR 75 · dofollow · paid
+- **[Tool Index](https://toolindex.net)** · DR 71 · dofollow · free + paid tier — Free tier requires a link back.
 - **[EU-Startups](https://www.eu-startups.com)** · DA 67 · dofollow · free — EU-focused.
 - **[There's An AI For That](https://theresanaiforthat.com)** · DR 62 · dofollow · free + paid tier — Largest AI directory.
 - **[Tidy Repo](https://tidyrepo.com)** · DA 59 · dofollow · free
