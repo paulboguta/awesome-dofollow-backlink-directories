@@ -29,6 +29,7 @@
 - **[Product Hunt](https://www.producthunt.com)** · DR 91 · dofollow · free — Schedule launch day.
 - **[AlternativeTo](https://alternativeto.net)** · DR 76 · dofollow · free — List as alternative to competitors.
 - **[SaaSHub](https://www.saashub.com)** · DR 76 · dofollow · free — Register then submit.
+- **[AffiliList](https://www.affililist.com/submit)** · DR 30+ · dofollow · paid ($39 one-time) · Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - **[VCCircle](https://www.vccircle.com)** · DA 73 · dofollow · free
 - **[StackShare](https://stackshare.io)** · DR 72 · dofollow · free — Dev-facing only.
 - **[F6S](https://www.f6s.com)** · DR 72 · dofollow · free — Startup ecosystem platform — also doubles as accelerator/program discovery.
